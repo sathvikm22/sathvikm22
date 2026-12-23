@@ -20,8 +20,6 @@ I like solving problems. I build LLM-powered systems (agentic AI, RAG, vision LL
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-1E293B.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sathvik-madhyastha/)
 [![Email](https://img.shields.io/badge/Email-1E293B.svg?logo=gmail&logoColor=white)](mailto:sathvikmadhyastha46@gmail.com)
-[![LeetCode](https://img.shields.io/badge/LeetCode-1E293B.svg?logo=leetcode&logoColor=white)](https://leetcode.com/u/sathvikm22)
-[![CodeChef](https://img.shields.io/badge/CodeChef-1E293B.svg?logo=codechef&logoColor=white)](https://www.codechef.com/users/sathvikm_22)
 
 ## Tech Stack
 
